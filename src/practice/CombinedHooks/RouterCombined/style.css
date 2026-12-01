@@ -1,0 +1,338 @@
+
+/* =====================================
+   GLOBAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.7;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+nav {
+    background-color: #172554;
+    padding: 18px 45px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    text-decoration: none;
+    color: #e2e8f0 !important;
+    font-size: 17px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #334c86;
+    color: white !important;
+}
+
+nav a.active {
+    background-color: #3b82f6;
+    color: white !important;
+}
+
+/* =====================================
+   GENERAL HEADINGS
+===================================== */
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+h4 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+h5 {
+    font-size: 14px;
+}
+
+/* =====================================
+   HOME PAGE
+===================================== */
+
+.home {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.home h2 {
+    color: #0f766e;
+}
+
+.home h3 {
+    color: #2563eb;
+}
+
+.home h4 {
+    color: #ea580c;
+    font-size: 40px;
+}
+
+/* =====================================
+   CONCEPTS PAGE
+===================================== */
+
+.concepts {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.concepts > h3:first-child {
+    color: #7c3aed;
+}
+
+.concepts > h3:nth-child(2) {
+    color: #2563eb;
+}
+
+.concepts > p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+/* Cards Container */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* Individual Cards */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 0;
+    border-radius: 12px;
+    border-left: 5px solid #7c3aed;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.card h5 {
+    color: #9333ea;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+/* Card Button */
+
+.card button {
+    margin-top: auto;
+}
+
+/* =====================================
+   FEEDBACK PAGE
+===================================== */
+
+.feedback {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.feedback h3 {
+    color: #0891b2;
+    margin-bottom: 20px;
+}
+
+/* Feedback Form */
+
+form {
+    background-color: white;
+    padding: 30px;
+    max-width: 550px;
+    border-radius: 12px;
+    border-top: 5px solid #0891b2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+label {
+    display: inline-block;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #0891b2;
+    box-shadow: 0 0 6px rgba(8, 145, 178, 0.2);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    margin: 8px 8px 8px 0;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Feedback Submit Button */
+
+form button {
+    width: 100%;
+    background-color: #0891b2;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background-color: #0e7490;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .card-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .home,
+    .concepts,
+    .feedback {
+        padding: 30px;
+    }
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px 10px;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 7px 10px;
+    }
+
+    .home,
+    .concepts,
+    .feedback {
+        padding: 20px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    form {
+        padding: 20px;
+        width: 100%;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .home h4 {
+        font-size: 32px;
+    }
+
+    button {
+        padding: 9px 14px;
+    }
+}
